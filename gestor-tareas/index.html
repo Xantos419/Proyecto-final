@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Gestión de Tareas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Sistema de Gestión de Tareas</h1>
+
+<h2>Filtro de tareas</h2>
+<select id="filtro" onchange="filtrarTareas()">
+<option value="Todos">Todos</option>
+<option value="Por hacer">Por hacer</option>
+<option value="En progreso">En progreso</option>
+<option value="Rechazado">Rechazado</option>
+<option value="Cancelado">Cancelado</option>
+<option value="Cerrado">Cerrado</option>
+<option value="En pruebas de calidad">En pruebas de calidad</option>
+<option value="En validación por el usuario">En validación por el usuario</option>
+</select>
+
+<h2>Lista de Tareas</h2>
+
+<table border="1" id="tablaTareas">
+<thead>
+<tr>
+<th>ID</th>
+<th>Titulo</th>
+<th>Estatus</th>
+<th>Comentarios</th>
+</tr>
+</thead>
+
+<tbody id="cuerpoTabla"></tbody>
+</table>
+
+<h2>Consulta / Cambio de datos</h2>
+
+<label>ID</label>
+<input type="text" id="id" readonly>
+
+<label>Titulo</label>
+<input type="text" id="titulo" readonly>
+
+<label>Estatus</label>
+<select id="estatus">
+<option>En progreso</option>
+<option>Rechazado</option>
+<option>Cancelado</option>
+<option>Cerrado</option>
+<option>En pruebas de calidad</option>
+<option>En validación por el usuario</option>
+<option>En proceso de liberación</option>
+</select>
+
+<label>Comentarios</label>
+<textarea id="comentarios" readonly></textarea>
+
+<label>Nuevo comentario</label>
+<textarea id="nuevoComentario"></textarea>
+
+<br><br>
+
+<button onclick="actualizarTarea()">Actualizar tarea</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
